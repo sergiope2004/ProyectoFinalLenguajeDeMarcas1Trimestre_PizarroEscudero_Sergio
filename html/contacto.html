@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>albarregasZon.com</title>
+    <link rel='stylesheet' href='/css/contacto.css'>
+</head>
+<body>
+    
+    <header class="cabecera">
+        
+        <div class="logo">
+            <img src="/img/logo_header.png">
+        </div>
+
+        <div class="contenedor-menu-header">
+            <nav class="menu-header">
+                <a href="../index.html">Inicio</a>
+                <a href="/html/productos.html">Productos</a>
+                <a href="/html/contacto.html">Contacto</a>
+            </nav>
+        </div>
+
+        <div class="buscar">
+            <input type="text" placeholder="Buscar...">
+        </div>
+
+    </header>
+
+    <main class="cuerpo-pagina">
+
+        <div class="titulo-cuerpo">
+            <h1>Contacto: cualquier duda o pregunta sobre nuestra página "ficticia" puede dejarla a continuación. </h1>
+        </div>
+
+        <div class="contenedor-formulario">
+            <div class="nombre-formulario">
+                <label for="nombre">Nombre completo: </label><br>
+                <input type="text" placeholder="Introduzca su nombre y apellidos" required title="Ejemplo valido: Sergio Pizarro Escudero" id="nombreCompleto" name="nombreCompleto" pattern="([A-ZÁÉÍÓÚÑ][a-záéíóúñ]+ ){2,3}([A-ZÁÉÍÓÚÑ][a-záéíóúñ]+)">
+            </div>
+            
+            <div class="correo-formulario">
+                <label for="correo">Correo electrónico: </label><br>
+                <input type="email" placeholder="Introduzca su correo electronico" required title="Ejemplo valido: Sergioizarro@gmail.com" id="correo" name="correo" pattern="[A-Za-z0-9]+@(gmail|hotmail)\.(es|com)">
+            </div>
+
+            <div class="telefono-formulario">
+                <label for="telefono">Teléfono: </label><br>
+                <input type="tel" placeholder="Introduzca su teléfono móvil" id="telefono" name="telefono" pattern="(\+34|\+351|\+376) [0-9]{3} [0-9]{2} [0-9]{2} [0-9]{2}" title="Ejemplo: (+34,+351,+376) 666 66 66 66">
+            </div>
+
+            <div class="estudios-formulario">
+                <label for="estudios">Nivel de estudios:</label><br>
+                <input type="text" id="estudios" name="estudios" list="lista-estudios" placeholder="Introduce tu nivel de estudios" pattern="Primaria|ESO|Bachillerato|Universidad|Formación Profesional" required>
+
+                <datalist id="lista-estudios">
+                    <option value="Primaria">
+                    <option value="ESO">
+                    <option value="Bachillerato">
+                    <option value="Universidad">
+                    <option value="Formación Profesional">
+                </datalist>
+            </div>
+            <br>
+            <input type="submit" value="Enviar formulario">
+
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="imagen-footer">
+            <img src="/img/logo_43.png">
+        </div>
+        
+        <div class="copyright">
+            © 2004-2026, albarregasZon.com, Inc. o sus afiliados
+        </div>
+        
+        <div class="bandera-footer">
+            <p>🏴‍☠️</p>
+        </div>
+    </footer>
+    
+</body>
+</html>

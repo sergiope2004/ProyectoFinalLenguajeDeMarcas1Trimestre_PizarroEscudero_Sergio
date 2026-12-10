@@ -1,0 +1,220 @@
+/* --------------- VARIABLES ----------------------------------- */
+
+:root {
+    --color-naranja: #FF9800;
+}
+
+/* --------------- PRINCIPAL ----------------------------------- */
+
+*{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+body{
+    margin: 0;
+    min-width: 700px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-image: url(/img/Fondo.png);
+    background-attachment: fixed;}
+
+.logo img{
+    width: 200px;
+}
+
+.cabecera{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: white;
+}
+
+.menu-header a{
+    line-height: 70px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+.menu-header a:hover{
+    color: #FF9800;
+    text-shadow: 2px 2px 4px rgb(0 0 0 / 0.3);
+}
+
+.menu-header{
+    word-spacing: 10px;
+}
+
+.buscar{
+    line-height: 70px;
+}
+
+.cabecera input{
+    border: #808080 solid 1px;
+    border-radius: 5px;
+    background-color: rgb(234, 234, 234);
+    padding: 7px;
+    margin-right: 9px;
+    transition: box-shadow 0.3s;
+}
+
+.cabecera input:hover{
+    box-shadow: 2px 2px 4px rgb(0 0 0 / 0.3);
+}
+
+.cabecera input::placeholder{
+    color: #808080;
+}
+
+/* -------------------- CUERPO PAGINA ------------------------------ */
+
+.cuerpo-pagina{
+    background-color: white;
+    border: white 20px solid;
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titulo-cuerpo{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgb(0 0 0 / 0.3);
+}
+
+.producto{
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+.galeria{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.galeria img{
+    width: 100%;
+    max-width: 450px;
+}
+
+.informacion{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.estrellas{
+    color: #FF9800;
+    font-size: 20px;
+}
+
+.informacion h3{
+    color: #B12704;
+    font-size: 35px;
+    margin-top: 0;
+}
+
+.informacion p{
+    line-height: 1.7;
+}
+
+.informacion ul li{
+    margin-bottom: 12px;
+}
+
+.comprar{
+    width: 50%;
+    align-self: center;
+    background-color: #FFA41C;
+    border: none;
+    border-radius: 25px;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: opacity 0.3s;
+}
+
+.comprar:hover{
+    opacity: 0.9;
+}
+
+.opiniones{
+    width: 100%;
+    margin-top: 50px;
+}
+
+.opiniones h2{
+    text-align: center;
+}
+
+.opiniones table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+.opiniones caption{
+    padding: 10px;
+    color: #555;
+    font-size: 14px;
+}
+
+.opiniones th,
+.opiniones td{
+    padding: 14px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.opiniones th{
+    background-color: var(--color-naranja);
+    color: #fff;
+}
+
+.opiniones tbody tr:nth-child(even){
+    background-color: #fff4e6;
+}
+
+.valoracion{
+    color: var(--color-naranja);
+    white-space: nowrap;
+}
+
+
+
+/* -------------------- PIE PAGINA ------------------------------ */
+
+.pie-pagina{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    border: white solid 5px;
+    background-color: white;
+}
+
+.copyright{
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.imagen-footer img{
+    width: 50px;
+}

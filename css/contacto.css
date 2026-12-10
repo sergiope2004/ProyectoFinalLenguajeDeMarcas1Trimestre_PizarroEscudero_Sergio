@@ -1,0 +1,151 @@
+/* --------------- VARIABLES ----------------------------------- */
+
+:root {
+    --color-naranja: #FF9800;
+}
+
+/* --------------- PRINCIPAL ----------------------------------- */
+
+*{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+body{
+    margin: 0;
+    min-width: 700px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-image: url(/img/Fondo.png);
+    background-attachment: fixed;}
+
+.logo img{
+    width: 200px;
+}
+
+.cabecera{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: white;
+}
+
+.menu-header a{
+    line-height: 70px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+.menu-header a:hover{
+    color: #FF9800;
+    text-shadow: 2px 2px 4px rgb(0 0 0 / 0.3);
+}
+
+.menu-header{
+    word-spacing: 10px;
+}
+
+.buscar{
+    line-height: 70px;
+}
+
+.cabecera input{
+    border: #808080 solid 1px;
+    border-radius: 5px;
+    background-color: rgb(234, 234, 234);
+    padding: 7px;
+    margin-right: 9px;
+    transition: box-shadow 0.3s;
+}
+
+.cabecera input:hover{
+    box-shadow: 2px 2px 4px rgb(0 0 0 / 0.3);
+}
+
+.cabecera input::placeholder{
+    color: #808080;
+}
+
+/* -------------------- CUERPO PAGINA ------------------------------ */
+
+.cuerpo-pagina{
+    background-color: white;
+    border: white 20px solid;
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.titulo-cuerpo{
+    display: flex;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgb(0 0 0 / 0.3);
+}
+
+.contenedor-formulario{
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 15px;
+    border: #FF9800 2px solid;
+    background-color: #fff1dc;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: justify;
+    box-shadow: 2px 2px 4px rgb(0 0 0 / 0.3);
+}
+
+.contenedor-formulario input{
+    width: 95%;
+}
+
+input[type="text"],input[type="email"],input[type="tel"]{
+    padding: 7px;
+    margin-top: 5px;
+    transition: transform 0.3s;
+}
+
+input[type="text"]:hover,input[type="email"]:hover,input[type="tel"]:hover{
+    transform: scale(1.03);
+}
+
+input[type="submit"]{
+    grid-column: 1 / 3;
+    justify-self: center;
+    width: auto;
+    padding: 16px;
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+input[type="submit"]:hover{
+    transform: scale(1.03);
+    box-shadow: 2px 2px 4px rgb(0 0 0 / 0.3);
+}
+
+
+/* -------------------- PIE PAGINA ------------------------------ */
+
+.pie-pagina{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    border: white solid 5px;
+    background-color: white;
+}
+
+.copyright{
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.imagen-footer img{
+    width: 50px;
+}
