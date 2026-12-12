@@ -99,6 +99,21 @@ body{
     width: 90px;
 }
 
+.video-presentacion{
+    margin-bottom: 20px;
+    overflow: hidden;
+    border: #FF9800 2px solid;
+    border-radius: 15px;
+    background-color: #000;
+    box-shadow: 2px 2px 4px rgb(0 0 0 / 0.3);
+}
+
+.video-presentacion video{
+    display: block;
+    width: 100%;
+    max-height: 500px;
+}
+
 .inicio h2,
 .contenido h2,
 .contacto h2{

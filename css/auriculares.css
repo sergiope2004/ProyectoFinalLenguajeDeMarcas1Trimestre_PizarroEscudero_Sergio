@@ -119,7 +119,7 @@ body{
 
 .estrellas{
     color: #FF9800;
-    font-size: 20px;
+    font-size: 24px;
 }
 
 .informacion h3{
@@ -152,6 +152,21 @@ body{
 
 .comprar:hover{
     opacity: 0.9;
+}
+
+.mas-auriculares{
+    margin: 30px 0 0;
+    text-align: center;
+}
+
+.mas-auriculares a{
+    color: #B12704;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.mas-auriculares a:hover{
+    color: var(--color-naranja);
 }
 
 .opiniones{

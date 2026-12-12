@@ -155,6 +155,21 @@ body{
     opacity: 0.9;
 }
 
+.mas-amuletos{
+    margin: 30px 0 0;
+    text-align: center;
+}
+
+.mas-amuletos a{
+    color: #B12704;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.mas-amuletos a:hover{
+    color: var(--color-naranja);
+}
+
 .opiniones{
     width: 100%;
     margin-top: 50px;

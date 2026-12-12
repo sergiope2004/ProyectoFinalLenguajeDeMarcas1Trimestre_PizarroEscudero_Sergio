@@ -153,6 +153,11 @@ body{
     font-weight: bold;
 }
 
+.valoracion{
+    color: var(--color-naranja);
+    font-size: 24px;
+}
+
 .destacado{
     border: #FF9800 2px solid;
 }
