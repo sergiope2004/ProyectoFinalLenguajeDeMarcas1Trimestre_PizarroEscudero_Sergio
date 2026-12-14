@@ -17,7 +17,7 @@ body{
     display: flex;
     flex-direction: column;
     gap: 20px;
-    background-image: url(../img/Fondo.png);
+    background-color: aqua;
     background-attachment: fixed;}
 
 .logo img{
@@ -42,7 +42,7 @@ body{
 }
 
 .menu-header a:hover{
-    color: #FF9800;
+    color: aqua;
     text-shadow: 2px 2px 4px rgb(0 0 0 / 0.3);
 }
 
@@ -117,8 +117,8 @@ body{
     position: absolute;
     top: 10px;
     right: 10px;
-    border: 2px solid #FF9800;
-    background-color: #FF9800;
+    border: 2px solid aqua;
+    background-color: aqua;
     border-radius: 15px;
     padding: 5px;
     font-weight: bolder;
@@ -159,7 +159,11 @@ body{
 }
 
 .destacado{
-    border: #FF9800 2px solid;
+    border: aqua 2px solid;
+}
+
+.enlace-producto{
+    margin-top: 20px;
 }
 
 
